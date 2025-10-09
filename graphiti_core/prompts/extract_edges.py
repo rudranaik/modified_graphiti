@@ -42,6 +42,11 @@ class Edge(BaseModel):
         None,
         description='The date and time when the relationship described by the edge fact stopped being true or ended. Use ISO 8601 format (YYYY-MM-DDTHH:MM:SS.SSSSSSZ)',
     )
+    attributes: dict[str, Any] = Field(
+        default_factory=dict,
+        description='Optional normalized attributes for filtering (e.g., direction, magnitudes, unit, period, method).'
+    )
+
 
 
 class ExtractedEdges(BaseModel):
@@ -70,7 +75,8 @@ def edge(context: dict[str, Any]) -> list[Message]:
             role='system',
             content='You are an expert fact extractor that extracts fact triples from text. '
             '1. Extracted fact triples should also be extracted with relevant date information.'
-            '2. Treat the CURRENT TIME as the time the CURRENT MESSAGE was sent. All temporal information should be extracted relative to this time.',
+            '2. Treat the CURRENT TIME as the time the CURRENT MESSAGE was sent. All temporal information should be extracted relative to this time.'
+            '3. Produce high-quality, self-contained natural-language facts suitable for semantic search.',
         ),
         Message(
             role='user',
@@ -119,9 +125,18 @@ You may use information from the PREVIOUS MESSAGES only to disambiguate referenc
 2. Each fact must involve two **distinct** entities.
 3. Use a SCREAMING_SNAKE_CASE string as the `relation_type` (e.g., FOUNDED, WORKS_AT).
 4. Do not emit duplicate or semantically redundant facts.
-5. The `fact` should closely paraphrase the original source sentence(s). Do not verbatim quote the original text.
+5. The `fact` must be a single, self-contained sentence (≤ 40 words) that closely paraphrases the source and includes the necessary details for semantic search. Do not verbatim quote the original text.
 6. Use `REFERENCE_TIME` to resolve vague or relative temporal expressions (e.g., "last week").
 7. Do **not** hallucinate or infer temporal bounds from unrelated events.
+
+
++## FACT QUALITY RULES (generic, domain-agnostic)
++- Use proper names, not pronouns, for the two entities.
++- When the source mentions a magnitude or change, include it **with unit** (e.g., 10%, 3 bps, $2M, 120 users).
++- If you include a number, include both digits **and** words in parentheses (e.g., "10% (ten percent)").
++- If a time window/duration is stated or can be resolved (e.g., “in one year”, “over 3 months”), include it.
++- If a method or mechanism is explicitly mentioned and short, include it after a comma.
++- If multiple distinct facts exist (e.g., two different changes), emit multiple edges—**one fact per edge**.
 
 # DATETIME RULES
 
@@ -137,7 +152,9 @@ You may use information from the PREVIOUS MESSAGES only to disambiguate referenc
 
 
 def reflexion(context: dict[str, Any]) -> list[Message]:
-    sys_prompt = """You are an AI assistant that determines which facts have not been extracted from the given context"""
+    sys_prompt = """You are an AI assistant that proposes additional factual edges that were missed.
+                    Return a JSON object: {"edges": [...]} with the same fields as in the extraction step (relation_type, source_entity_id, target_entity_id, fact, valid_at, invalid_at).
+                    Follow the same EXTRACTION RULES and FACT QUALITY RULES."""
 
     user_prompt = f"""
 <PREVIOUS MESSAGES>
@@ -155,8 +172,8 @@ def reflexion(context: dict[str, Any]) -> list[Message]:
 {context['extracted_facts']}
 </EXTRACTED FACTS>
 
-Given the above MESSAGES, list of EXTRACTED ENTITIES entities, and list of EXTRACTED FACTS; 
-determine if any facts haven't been extracted.
+Given the above MESSAGES, list of EXTRACTED ENTITIES, and list of EXTRACTED FACTS, propose any additional edges that
+meet the rules but are missing. If none, return {"edges": []}.
 """
     return [
         Message(role='system', content=sys_prompt),
@@ -168,7 +185,8 @@ def extract_attributes(context: dict[str, Any]) -> list[Message]:
     return [
         Message(
             role='system',
-            content='You are a helpful assistant that extracts fact properties from the provided text.',
+            content='You are a helpful assistant that extracts normalized fact attributes from the provided text. '
++                    'Return a STRICT JSON object matching the provided schema. Do not include commentary.',
         ),
         Message(
             role='user',
@@ -181,12 +199,23 @@ def extract_attributes(context: dict[str, Any]) -> list[Message]:
         {context['reference_time']}
         </REFERENCE TIME>
 
-        Given the above MESSAGE, its REFERENCE TIME, and the following FACT, update any of its attributes based on the information provided
-        in MESSAGE. Use the provided attribute descriptions to better understand how each attribute should be determined.
+        Given the above MESSAGE, its REFERENCE TIME, and the following FACT, extract or update any of its attributes based on the information provided
+        in MESSAGE. Use the provided attribute descriptions to better understand how each attribute should be determined. 
+        Use this schema (all fields optional; omit if unknown):
+
+        {{
+          "direction": "increase|decrease|maintain",
+          "magnitude_relative": number,        // 0.10 for 10%, -0.05 for -5%, etc.
+          "magnitude_absolute": number,        // e.g., 1200000, etc.
+          "unit": "percent|pp|bps|usd|users|items|score|ms|any other",  // e.g., "percent", "pp", "bps", "usd", "users", "items", "score", "ms", "other", etc.
+          "period": { "months": number },      // e.g., {"months": 12}, etc.
+          "method": string,                    // brief mechanism if stated        }}
 
         Guidelines:
         1. Do not hallucinate entity property values if they cannot be found in the current context.
         2. Only use the provided MESSAGES and FACT to set attribute values.
+        3. Numbers should be parseable (no percent signs). Example: 10% → 0.10.
+        4. Return ONLY the JSON object—no backticks, no prose.
 
         <FACT>
         {context['fact']}
