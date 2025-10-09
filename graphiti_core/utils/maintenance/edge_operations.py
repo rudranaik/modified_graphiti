@@ -537,6 +537,7 @@ async def resolve_extracted_edge(
     )
     response_object = EdgeDuplicate(**llm_response)
     duplicate_facts = response_object.duplicate_facts
+    # print(f'Duplicate facts: {duplicate_facts}')
 
     # Validate duplicate_facts are in valid range for EXISTING FACTS
     invalid_duplicates = [i for i in duplicate_facts if i < 0 or i >= len(related_edges)]
