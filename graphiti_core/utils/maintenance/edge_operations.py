@@ -234,7 +234,7 @@ async def extract_edges(
         )
 
     logger.debug(f'Extracted edges: {[(e.name, e.uuid) for e in edges]}')
-
+    print(f'Created new edge: {edge.name} from (UUID: {edge.source_node_uuid}) to (UUID: {edge.target_node_uuid})')
     return edges
 
 

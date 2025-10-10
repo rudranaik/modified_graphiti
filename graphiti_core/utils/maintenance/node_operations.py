@@ -155,7 +155,8 @@ async def extract_nodes(
         response_object = ExtractedEntities(**llm_response)
 
         extracted_entities: list[ExtractedEntity] = response_object.extracted_entities
-
+        [print (e.name) for e in extracted_entities]
+        
         reflexion_iterations += 1
         if reflexion_iterations < MAX_REFLEXION_ITERATIONS:
             missing_entities = await extract_nodes_reflexion(

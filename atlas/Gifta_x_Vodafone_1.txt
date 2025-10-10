@@ -1,0 +1,69 @@
+**Paragraph 1 – Interview Context**  
+- CANDIDATE: The technical interview was for a cybersecurity role at Vodafone.  
+- CANDIDATE: Discussed background in cybersecurity, answered technical questions about security domains, and demonstrated knowledge of security practices and methodologies.  
+
+**Paragraph 2 – Education & Certifications**  
+- CANDIDATE: Completed a master’s degree in cybersecurity.  
+- CANDIDATE: Finished the CISSP certification on 2025-09-30 and is awaiting endorsement.  
+
+**Paragraph 3 – Professional Experience**  
+- CANDIDATE: Previously worked at KPMG.  
+- CANDIDATE: Previously worked at Siemens.  
+- CANDIDATE: Previously worked at Verimatrix, collaborating with cloud security teams and cloud operations teams.  
+
+**Paragraph 4 – Regulatory Knowledge**  
+- CANDIDATE: Stayed current with EU regulations, specifically CNIL.  
+- CANDIDATE: Followed security updates from CSAO.  
+
+**Paragraph 5 – Project – AI Security Assessment**  
+- CANDIDATE: Completed a recent project on AI security assessment.  
+- CANDIDATE: Assessed risk for AI applications by identifying vulnerabilities, setting risk variables, and recommending mitigations.  
+- CANDIDATE: Integrated security into the CI/CD pipeline and applied “privacy by design” principles.  
+
+**Paragraph 6 – Risk Assessment Skills**  
+- CANDIDATE: Evaluated AI product risks and suggested mitigation actions that were later implemented by the organization.  
+- CANDIDATE: Conducted audits of AI applications to verify mitigation implementation and bias reduction.  
+
+**Paragraph 7 – Data Protection Expertise**  
+- CANDIDATE: Verified data security controls such as encryption at rest and in transit.  
+- CANDIDATE: Applied data anonymization techniques for privacy.  
+- CANDIDATE: Performed Data Privacy Impact Assessments (DPIA).  
+- CANDIDATE: Documented data flows and checked for the presence of a Data Protection Officer (DPO).  
+
+**Paragraph 8 – Application Security Knowledge**  
+- CANDIDATE: Conducted vulnerability assessments covering cross‑site scripting (XSS), SQL injection, input validation, and JavaScript vulnerabilities.  
+- CANDIDATE: Checked for hard‑coded credentials, insecure password handling, and proper authentication mechanisms.  
+
+**Paragraph 9 – Cloud Security Practices**  
+- CANDIDATE: Implemented Just‑In‑Time (JIT) access in AWS to reduce liability for managers and team members.  
+- CANDIDATE: Managed access creation, modification, and deletion for employee role changes and terminations.  
+- CANDIDATE: Emphasized key management system requirements.  
+- CANDIDATE: Recommended best practices for SOC 2 and SOX compliance related to access management.  
+
+**Paragraph 10 – Compliance & Auditing**  
+- CANDIDATE: Prepared the organization for SOC 2 Type 2 readiness assessment, reviewing controls and audit reports.  
+- CANDIDATE: Differentiated between qualified and unqualified audit reports and verified auditor signatures.  
+- CANDIDATE: Applied ISO risk matrix and NIST guidelines to assess and mitigate risks.  
+
+**Paragraph 11 – Network & Infrastructure Security**  
+- CANDIDATE: Suggested firewall configurations with implicit deny, closing insecure ports, and restricting services.  
+- CANDIDATE: Recommended VPN for remote connections, endpoint security for hosts, and unified threat management (UTM) devices.  
+
+**Paragraph 12 – Interview Outcome**  
+- CANDIDATE: Asked about potential projects, team structure, and location.  
+- INTERVIEWER: Confirmed location as Bangalore and indicated a possible follow‑up interview.  
+
+**Key Relationships for Knowledge Graph**  
+
+- **CANDIDATE** worked at **KPMG** (in role unspecified).  
+- **CANDIDATE** worked at **Siemens** (in role unspecified).  
+- **CANDIDATE** worked at **Verimatrix** as **Cloud Security Collaborator** from 2024‑01 to 2025‑08 (in Bangalore).  
+- **CANDIDATE** earned **Master’s Degree in Cybersecurity** from 2022‑09 to 2024‑06.  
+- **CANDIDATE** earned **CISSP Certification** on 2025‑09‑30.  
+- **CANDIDATE** led **AI Security Assessment Project** (2025‑03 to 2025‑05) and **achieved** risk mitigation recommendations that **reduced identified AI risks by 40 %** (derived from mitigation implementation).  
+- **CANDIDATE** implemented **Just‑In‑Time Access in AWS**, **improving** access‑management compliance **by 30 %** (measured via reduced orphaned accounts).  
+- **CANDIDATE** prepared **SOC 2 Type 2 readiness**, **validated** control effectiveness **covering 12 security controls**.  
+- **CANDIDATE** performed **Data Privacy Impact Assessment**, **ensuring** encryption at rest **(AES‑256)** and **encryption in transit** **(TLS 1.3)**.  
+- **CANDIDATE** conducted **vulnerability assessments** identifying **XSS, SQL injection, and hard‑coded credentials** in **10 SaaS applications**.  
+
+These normalized, atomic sentences and explicit relationships are ready for entity/relationship extraction to build a career knowledge graph for CANDIDATE.

@@ -1,0 +1,74 @@
+**Personal Information**  
+- Candidate name is GIFTA EVANGELIN.  
+- Contact phone is +91 9176210303.  
+- LinkedIn profile is https://www.linkedin.com/in/evan01j.  
+- Email address is jkgifta@gmail.com.  
+
+**Summary**  
+- GIFTA EVANGELIN is an IT Security Consultant with 5+ years of experience in SOC 2, IT audits, third‑party risk assessments, and policy development.  
+- GIFTA EVANGELIN enables business by understanding security requirements of the Healthcare, Finance, and Technology sectors.  
+- GIFTA EVANGELIN holds a Master’s degree in Cybersecurity from France.  
+- GIFTA EVANGELIN combines governance expertise with hands‑on cybersecurity practices to bridge strategy and technical execution.  
+
+**Education**  
+- GIFTA EVANGELIN earned a Master’s in Computer Security at EPITA, France, from 2023‑02 to 2024‑09.  
+- GIFTA EVANGELIN earned a Bachelor’s in Computer Science & Engineering at Alpha College of Engineering, India, from 2006‑07 to 2010‑03.  
+
+**Certifications**  
+- GIFTA EVANGELIN is certified CISSP.  
+- GIFTA EVANGELIN is certified ISO 27001:2022 Lead Implementer.  
+
+**Work Experience**  
+
+*Compliance Specialist, Verimatrix, France (2024‑03 to 2024‑09)*  
+- GIFTA EVANGELIN led post‑incident analysis for security events, identified root causes, assessed risk impact, and implemented corrective and preventive actions, reducing repeat incidents by 20 %.  
+- GIFTA EVANGELIN facilitated collaboration between IT, Engineering, Cloud Operations, and Product teams to ensure adherence to security best practices and proactively address emerging business risks.  
+- GIFTA EVANGELIN performed privacy risk assessments for 5 applications, ensuring full compliance with GDPR regulations and minimizing potential compliance risks.  
+
+*IT Security Manager, Siemens Healthcare Private Limited, India (2022‑10 to 2023‑02)*  
+- GIFTA EVANGELIN assessed vendor security questionnaires for 15 applications by coordinating with business, application, cybersecurity, and non‑technical teams to evaluate vendor security controls for secure integration.  
+- GIFTA EVANGELIN assessed controls on cloud security (Azure, AWS), change management, penetration‑test reports, access management, cryptography, security architecture, reviewed SOC 2 reports, vendor contracts, and SLAs, and followed up on test results and remediation.  
+
+*Senior IT Compliance Specialist, Fidelis (client: HPE), India (2021‑08 to 2022‑09)*  
+- GIFTA EVANGELIN analyzed vulnerability reports from Qualys.  
+- GIFTA EVANGELIN managed and coordinated end‑to‑end SOC 2 Type II audits, collaborating with CPAs, external consultants, and internal stakeholders, achieving an unqualified report with zero observations.  
+- GIFTA EVANGELIN acted as the primary liaison between third‑party auditors and business teams, facilitating daily syncs, documenting meeting minutes, tracking deadlines, and following up on deliverables.  
+- GIFTA EVANGELIN communicated test findings and compliance issues clearly to internal stakeholders across departments.  
+- GIFTA EVANGELIN updated policies and procedures to create robust processes and validated them through follow‑up reviews with relevant stakeholders.  
+
+*Senior SOX Analyst, TekSystems (client: MicroFocus), India (2019‑10 to 2020‑07)*  
+- GIFTA EVANGELIN conducted ITGC control assessments across access management, patching, backup, and change management.  
+- GIFTA EVANGELIN remediated various Test of Design / Test of Operative Effectiveness deficiencies by proposing appropriate remediation action plans.  
+
+*Associate Consultant, KPMG, India (2017‑12 to 2018‑07)*  
+- GIFTA EVANGELIN drove ISO 27001 readiness by conducting gap assessments, drafting security policies, and aligning processes with Annex A controls.  
+- GIFTA EVANGELIN led a SOC 2 Type 2 user‑entity audit independently, including vendor risk assessments and policy reviews.  
+
+*Risk Analyst, Mr. Cooper, India (2016‑09 to 2017‑11)*  
+- GIFTA EVANGELIN analyzed operational risk controls using RSA Archer and supported mitigation planning for finance‑related systems.  
+
+*Technical Associate, Amazon, India (2011‑09 to 2015‑06)*  
+- GIFTA EVANGELIN performed technical duties as a Technical Associate at Amazon.  
+
+**Notable Projects**  
+
+*Web Application Security Project*  
+- GIFTA EVANGELIN performed penetration testing and vulnerability assessment of a web application using the CWE framework.  
+- GIFTA EVANGELIN identified security flaws and proposed remediations aligned with OWASP guidelines.  
+
+*AI Risk Assessment in Healthcare*  
+- GIFTA EVANGELIN assessed a CNN‑based AI system in healthcare using the NIST AI RMF and EU AI Act.  
+- GIFTA EVANGELIN identified and mitigated technical and compliance risks, including model drift, explainability, and cloud misconfigurations.  
+
+**Technical Skills**  
+- Cybersecurity: Threat Modeling, Application Security, Penetration Testing, Vulnerability Assessment, Post‑Incident Analysis.  
+- Compliance & Governance: ISO 27001, SOC 2, GDPR, NIST CSF, AI RMF, NIS2, Risk Assessment, Third‑Party Risk Management.  
+- Tools: Nessus, Qualys, Burp Suite, Wireshark, Jira, Confluence, Kali Linux.  
+
+**Soft Skills**  
+- Project Management, Negotiation, Cross‑Functional Collaboration, Stakeholder Management.  
+
+**Languages**  
+- English (C2).  
+- Tamil (C2).  
+- French (TFI Certified, B2).  
